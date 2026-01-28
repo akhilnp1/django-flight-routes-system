@@ -1,0 +1,18 @@
+{% extends 'routes/base.html' %}
+
+{% block content %}
+<h2>Shortest Route Between Two Airports</h2>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Find Route</button>
+</form>
+
+{% if result %}
+<div class="result">
+    Airport: {{ result.airport_code }}<br>
+    Duration: {{ result.duration }} minutes
+</div>
+{% endif %}
+{% endblock %}

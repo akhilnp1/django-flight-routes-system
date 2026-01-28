@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flight Routes System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 500px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        button {
+            background: #0066cc;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        button:hover {
+            background: #004c99;
+        }
+        .result {
+            margin-top: 15px;
+            padding: 10px;
+            background: #eaf2ff;
+            border-left: 4px solid #0066cc;
+        }
+        nav {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        nav a {
+            margin: 0 8px;
+            text-decoration: none;
+            color: #0066cc;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <nav>
+        <a href="/add/">Add Route</a> |
+        <a href="/nth/">Nth Node</a> |
+        <a href="/longest/">Longest</a> |
+        <a href="/shortest/">Shortest</a>
+    </nav>
+
+    {% block content %}{% endblock %}
+</div>
+
+</body>
+</html>

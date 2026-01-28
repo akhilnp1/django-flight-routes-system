@@ -1,0 +1,15 @@
+{% extends 'routes/base.html' %}
+
+{% block content %}
+<h2>Longest Duration Route</h2>
+
+{% if route %}
+<div class="result">
+    Airport: {{ route.airport_code }}<br>
+    Position: {{ route.position }}<br>
+    Duration: {{ route.duration }} minutes
+</div>
+{% else %}
+<p>No routes found.</p>
+{% endif %}
+{% endblock %}

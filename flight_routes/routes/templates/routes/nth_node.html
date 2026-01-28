@@ -1,0 +1,20 @@
+{% extends 'routes/base.html' %}
+
+{% block content %}
+<h2>Find Nth Left / Right Node</h2>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Search</button>
+</form>
+
+{% if result %}
+<div class="result">
+    <strong>Result:</strong><br>
+    Airport: {{ result.airport_code }}<br>
+    Position: {{ result.position }}<br>
+    Duration: {{ result.duration }} minutes
+</div>
+{% endif %}
+{% endblock %}
